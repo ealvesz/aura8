@@ -1,1 +1,318 @@
 
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#09251d">
+  <meta name="description" content="AURA8 Perfumaria. Descubra fragrâncias que expressam sua personalidade. Sua presença tem essência.">
+
+  <title>AURA8 Perfumaria | Sua presença tem essência</title>
+
+  <style>
+    :root {
+      --green: #09251d;
+      --green-light: #123c2e;
+      --gold: #c9a45c;
+      --cream: #f7f4ed;
+      --white: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--cream);
+      color: var(--green);
+      line-height: 1.6;
+    }
+
+    header {
+      min-height: 76px;
+      padding: 15px 7%;
+      background: var(--green);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .logo {
+      color: var(--gold);
+      font-size: 28px;
+      font-weight: bold;
+      letter-spacing: 5px;
+    }
+
+    .logo span {
+      display: block;
+      color: var(--white);
+      font-size: 10px;
+      letter-spacing: 4px;
+      text-align: center;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 25px;
+    }
+
+    nav a {
+      color: var(--white);
+      text-decoration: none;
+      font-size: 13px;
+      letter-spacing: 1px;
+    }
+
+    nav a:hover {
+      color: var(--gold);
+    }
+
+    .hero {
+      min-height: 590px;
+      padding: 90px 8%;
+      background:
+        linear-gradient(90deg, rgba(5, 25, 19, .96), rgba(5, 25, 19, .72)),
+        url('https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=1800&q=85')
+        center/cover;
+      display: flex;
+      align-items: center;
+    }
+
+    .hero-content {
+      max-width: 650px;
+      color: var(--white);
+    }
+
+    .eyebrow {
+      color: var(--gold);
+      font-size: 12px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-family: Georgia, serif;
+      font-size: clamp(42px, 7vw, 76px);
+      line-height: 1.1;
+      font-weight: normal;
+      margin-bottom: 22px;
+    }
+
+    h1 span {
+      color: var(--gold);
+    }
+
+    .hero p {
+      max-width: 480px;
+      color: #e2e5df;
+      font-size: 16px;
+      margin-bottom: 32px;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 15px 28px;
+      background: var(--gold);
+      color: var(--green);
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 12px;
+      letter-spacing: 1px;
+      border: 1px solid var(--gold);
+      transition: .2s;
+    }
+
+    .button:hover {
+      background: transparent;
+      color: var(--gold);
+    }
+
+    .intro {
+      padding: 85px 8%;
+      text-align: center;
+    }
+
+    .intro h2 {
+      font-family: Georgia, serif;
+      font-size: clamp(30px, 5vw, 43px);
+      font-weight: normal;
+      margin-bottom: 18px;
+    }
+
+    .intro p {
+      max-width: 650px;
+      margin: auto;
+      color: #606b63;
+    }
+
+    .gold-line {
+      width: 65px;
+      height: 2px;
+      background: var(--gold);
+      margin: 22px auto;
+    }
+
+    .features {
+      background: #eeeae0;
+      padding: 65px 8%;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 35px;
+      text-align: center;
+    }
+
+    .feature h3 {
+      font-family: Georgia, serif;
+      font-size: 21px;
+      font-weight: normal;
+      margin-bottom: 10px;
+    }
+
+    .feature p {
+      font-size: 14px;
+      color: #657067;
+    }
+
+    footer {
+      background: var(--green);
+      color: var(--white);
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    footer strong {
+      color: var(--gold);
+      letter-spacing: 3px;
+    }
+
+    footer p {
+      margin-top: 12px;
+      font-size: 12px;
+      color: #c7d0c9;
+    }
+
+    @media (max-width: 700px) {
+      header {
+        flex-direction: column;
+        padding: 18px;
+      }
+
+      nav {
+        justify-content: center;
+        gap: 14px;
+      }
+
+      nav a {
+        font-size: 11px;
+      }
+
+      .hero {
+        min-height: 540px;
+        padding: 70px 7%;
+      }
+
+      .hero p {
+        font-size: 15px;
+      }
+
+      .features {
+        grid-template-columns: 1fr;
+        padding: 50px 8%;
+        gap: 35px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">
+      AURA8
+      <span>PERFUMARIA</span>
+    </div>
+
+    <nav>
+      <a href="#inicio">INÍCIO</a>
+      <a href="#sobre">A MARCA</a>
+      <a href="#fragrancias">FRAGRÂNCIAS</a>
+      <a href="#contato">CONTATO</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-content">
+        <div class="eyebrow">A essência da sua presença</div>
+
+        <h1>
+          Sua presença<br>
+          tem <span>essência.</span>
+        </h1>
+
+        <p>
+          Descubra fragrâncias que traduzem personalidade,
+          elegância e autenticidade. Encontre a essência
+          que combina com você.
+        </p>
+
+        <a class="button" href="#fragrancias">
+          DESCOBRIR FRAGRÂNCIAS
+        </a>
+      </div>
+    </section>
+
+    <section class="intro" id="sobre">
+      <div class="eyebrow">Bem-vindo à AURA8</div>
+
+      <h2>Mais que uma fragrância.<br>Uma assinatura pessoal.</h2>
+
+      <div class="gold-line"></div>
+
+      <p>
+        Acreditamos que cada pessoa possui uma essência única.
+        A AURA8 nasce para aproximar você de fragrâncias que
+        acompanham momentos, despertam sensações e marcam
+        presenças.
+      </p>
+    </section>
+
+    <section class="features" id="fragrancias">
+      <div class="feature">
+        <h3>Personalidade</h3>
+        <p>Fragrâncias para expressar quem você é.</p>
+      </div>
+
+      <div class="feature">
+        <h3>Elegância</h3>
+        <p>Uma experiência que valoriza cada detalhe.</p>
+      </div>
+
+      <div class="feature">
+        <h3>Atendimento</h3>
+        <p>Estamos aqui para ajudar você a escolher.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contato">
+    <strong>AURA8 PERFUMARIA</strong>
+    <p>Sua presença tem essência.</p>
+    <p>Atendimento em todo o Brasil.</p>
+    <p>© 2026 AURA8. Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
+
